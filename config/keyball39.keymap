@@ -215,6 +215,13 @@ ZMK_TRI_STATE(swapper,
     ignored-key-positions = <LT2 RT2 RM1 RM2 RM3>;
 )
 
+/* Smart mouse - tri-state for MOUSE layer */
+ZMK_TRI_STATE(smart_mouse,
+    bindings = <&tog MOUSE>, <&none>, <&tog MOUSE>;
+    ignored-key-positions = <LT1 LT2 LT3 LM1 LM2 LM3 LM4 RM0 RM1 RM2 RM3 RM4 RH0 LH0 LH1 LH2>;
+    ignored-layers = <MOUSE NAV FN>;
+)
+
 /* Misc */
 #define CANCEL &kp K_CANCEL
 #define DSK_PREV &hmr LCTRL LG(LC(LEFT))
@@ -291,7 +298,7 @@ ZMK_LAYER(base,
 // ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤                            ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
     &kp Z         &kp X         &kp C         &kp V         &kp B                                      &kp N         &kp M         &comma_morph  &dot_morph    &qexcl
 // ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┼─────────────╮  ╭───────────┼─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
-    &kp TAB       &kp ESC       &kp LGUI      &smart_shft   &lt_spc NAV 0 &lt FN RET       SMART_NUM   &smart_shft                                             CANCEL
+    &kp TAB       &kp ESC       &smart_mouse  &smart_shft   &lt_spc NAV 0 &lt FN RET       SMART_NUM   &smart_shft                                             CANCEL
 // ╰─────────────┴─────────────┴─────────────┴─────────────┴─────────────┴─────────────╯  ╰───────────┴─────────────┴─────────────────────────────────────────┴─────────────╯
 )
 
