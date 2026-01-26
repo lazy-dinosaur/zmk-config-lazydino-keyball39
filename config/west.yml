@@ -28,6 +28,8 @@ manifest:
       url-base: https://github.com/zmkfirmware
     - name: kumamuk-git
       url-base: https://github.com/kumamuk-git
+    - name: mctechnology17
+      url-base: https://github.com/mctechnology17
 
   projects:
     - name: zmk
@@ -53,6 +55,12 @@ manifest:
       remote: kumamuk-git
       revision: main
       path: modules/zmk/pmw3610-driver
+
+    # Nice OLED/ePaper display widgets
+    - name: zmk-nice-oled
+      remote: mctechnology17
+      revision: main
+      path: modules/zmk/nice-oled
 
     # Only source necessary Zephyr modules. Remove this entire section to restore
     # the default (needed for less common hardware).
