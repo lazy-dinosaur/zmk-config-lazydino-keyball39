@@ -26,6 +26,8 @@ manifest:
       url-base: https://github.com/urob
     - name: zmkfirmware
       url-base: https://github.com/zmkfirmware
+    - name: kumamuk-git
+      url-base: https://github.com/kumamuk-git
 
   projects:
     - name: zmk
@@ -45,6 +47,12 @@ manifest:
       path: modules/zmk/tri-state
     - name: zmk-unicode
       path: modules/zmk/unicode
+
+    # PMW3610 trackball driver for Keyball39
+    - name: zmk-pmw3610-driver
+      remote: kumamuk-git
+      revision: main
+      path: modules/zmk/pmw3610-driver
 
     # Only source necessary Zephyr modules. Remove this entire section to restore
     # the default (needed for less common hardware).
