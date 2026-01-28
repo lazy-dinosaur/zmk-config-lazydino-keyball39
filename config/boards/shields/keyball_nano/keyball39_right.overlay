@@ -55,8 +55,8 @@
         spi-max-frequency = <2000000>;
         irq-gpios = <&gpio1 11 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>;
         automouse-layer = <5>;  // MOUSE layer
-        scroll-layers = <6>;    // SCROLL layer
-        snipe-layers = <7>;     // SNIPE layer
+        scroll-layers = <5>;    // SCROLL layer
+        snipe-layers = <6>;     // SNIPE layer
     };
 };
 
